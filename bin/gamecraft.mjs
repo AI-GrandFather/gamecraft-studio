@@ -4,7 +4,7 @@ import { simulateEconomy, sweepParameter } from "../src/simulator.mjs";
 import { writeExport } from "../src/exporters.mjs";
 import { startStudioServer } from "../src/server.mjs";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 function printHelp() {
   console.log(`gamecraft-studio v${VERSION} — Indie Game Economy Simulator & LiveOps Balance Engine
@@ -49,7 +49,7 @@ function printSimReport(sim) {
   );
   console.log(`Status: ${s.overallStatus} | Health Score: ${s.healthScore}/100`);
   console.log(
-    `Retention: D1 ${(s.d1Retention * 100).toFixed(1)}% | D7 ${(s.d7Retention * 100).toFixed(1)}% | D30 ${(s.d30Retention * 100).toFixed(1)}%`
+    `Economy-only retention: D1 ${(s.d1Retention * 100).toFixed(1)}% | D7 ${(s.d7Retention * 100).toFixed(1)}% | D30 ${(s.d30Retention * 100).toFixed(1)}%`
   );
   console.log(
     `Soft (${sim.meta.softCurrencyName}) Supply/Sink: ${s.softSupplySinkRatio}x | Deadlocks: ${s.deadlockedPlayers} (${(s.deadlockRate * 100).toFixed(2)}%) | ARPU: $${s.arpuUsd.toFixed(2)}`

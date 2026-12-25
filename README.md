@@ -17,6 +17,16 @@ Simulate 1,000–10,000 F2P, Minnow, Dolphin, and Whale players across 30+ days 
 
 ---
 
+![Terminal demo of gamecraft-studio](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/gamecraft-studio sim puzzle-crush
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## Quick Start
 
 ```bash

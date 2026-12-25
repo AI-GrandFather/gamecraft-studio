@@ -1,6 +1,6 @@
 {
   "name": "gamecraft-studio",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Local-first Indie Game Design, Monte Carlo Economy Simulator & LiveOps Balance Engine (CLI + interactive web studio) with zero dependencies.",
   "type": "module",
   "bin": {
@@ -42,5 +42,12 @@
   "homepage": "https://github.com/AI-GrandFather/gamecraft-studio#readme",
   "bugs": {
     "url": "https://github.com/AI-GrandFather/gamecraft-studio/issues"
-  }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
 }

@@ -218,7 +218,7 @@ export function renderStudioHtml() {
     <main>
       <div class="kpis">
         <div class="kpi"><div class="label">Balance Health</div><div id="kpi-health" class="val">—</div></div>
-        <div class="kpi"><div class="label">Retention D1 / D7 / D30</div><div id="kpi-retention" class="val">—</div></div>
+        <div class="kpi"><div class="label">Economy-only retention D1 / D7 / D30</div><div id="kpi-retention" class="val">—</div></div>
         <div class="kpi"><div class="label">Soft Supply / Sink</div><div id="kpi-inflation" class="val">—</div></div>
         <div class="kpi"><div class="label">ARPU Proxy</div><div id="kpi-arpu" class="val">—</div></div>
         <div class="kpi"><div class="label">Deadlocks</div><div id="kpi-deadlocks" class="val">—</div></div>
