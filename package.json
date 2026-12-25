@@ -4,7 +4,7 @@
   "description": "Local-first Indie Game Design, Monte Carlo Economy Simulator & LiveOps Balance Engine (CLI + interactive web studio) with zero dependencies.",
   "type": "module",
   "bin": {
-    "gamecraft": "./bin/gamecraft.mjs"
+    "gamecraft": "bin/gamecraft.mjs"
   },
   "exports": {
     ".": "./src/simulator.mjs",
@@ -37,7 +37,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AI-GrandFather/gamecraft-studio.git"
+    "url": "git+https://github.com/AI-GrandFather/gamecraft-studio.git"
   },
   "homepage": "https://github.com/AI-GrandFather/gamecraft-studio#readme",
   "bugs": {
