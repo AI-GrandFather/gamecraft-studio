@@ -1,0 +1,10 @@
+game-design
+game-economy
+monte-carlo
+indie-gamedev
+liveops
+unity
+godot
+gacha
+simulation
+nodejs

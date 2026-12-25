@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run test suite
+        run: npm test
+      - name: Smoke-test CLI audit on built-in presets
+        run: |
+          node bin/gamecraft.mjs sim puzzle-crush --players 1000 --days 14
+          node bin/gamecraft.mjs sim merge-story --players 1000 --days 14
+          node bin/gamecraft.mjs sim idle-dungeon --players 1000 --days 14

@@ -1,0 +1,43 @@
+{
+  "name": "gamecraft-studio",
+  "version": "1.0.0",
+  "description": "Local-first Indie Game Design, Monte Carlo Economy Simulator & LiveOps Balance Engine (CLI + interactive web studio) with zero dependencies.",
+  "type": "module",
+  "bin": {
+    "gamecraft": "./bin/gamecraft.mjs"
+  },
+  "exports": {
+    ".": "./src/simulator.mjs",
+    "./schema": "./src/schema.mjs",
+    "./presets": "./src/presets.mjs",
+    "./exporters": "./src/exporters.mjs",
+    "./server": "./src/server.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "studio": "node bin/gamecraft.mjs studio",
+    "sim": "node bin/gamecraft.mjs sim puzzle-crush"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "game-design",
+    "game-economy",
+    "monte-carlo",
+    "indie-gamedev",
+    "liveops",
+    "gacha-simulator",
+    "unity",
+    "godot",
+    "balance-engine",
+    "zero-dependencies"
+  ],
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-GrandFather/gamecraft-studio.git"
+  },
+  "homepage": "https://github.com/AI-GrandFather/gamecraft-studio#readme"
+}
