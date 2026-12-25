@@ -39,5 +39,8 @@
     "type": "git",
     "url": "https://github.com/AI-GrandFather/gamecraft-studio.git"
   },
-  "homepage": "https://github.com/AI-GrandFather/gamecraft-studio#readme"
+  "homepage": "https://github.com/AI-GrandFather/gamecraft-studio#readme",
+  "bugs": {
+    "url": "https://github.com/AI-GrandFather/gamecraft-studio/issues"
+  }
 }
